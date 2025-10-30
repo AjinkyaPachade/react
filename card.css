@@ -1,0 +1,44 @@
+*{
+    padding:0;
+    margin:0;
+}
+
+#heading{
+    color:orange;
+    margin-top:10px;
+    background-color: antiquewhite;
+    text-align: center;
+    border-style: dashed;
+}
+
+.card-container{
+    background-color: azure;
+    margin-top: 15px;
+    display:flex;
+    gap:20px;
+    justify-content: center;
+}
+
+.card:hover{
+    transform: translate(-10px);
+}
+
+
+.card{
+    background-color: aliceblue;
+    width:250px;
+    height:190px;
+    margin-left: 50px;
+    text-align: center;
+    align-content: center;
+}
+
+
+.card button{
+    cursor: pointer;
+    background-color: aqua;
+}
+
+button:hover{
+    background-color: bisque;
+}
